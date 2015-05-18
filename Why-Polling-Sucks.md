@@ -21,7 +21,7 @@ This sucks.  It's a waste of resources, and it's impossible to schedule the poll
 * Poll fast, i.e. every minute.  This wastes server resources on both sides, and a minute isn't even that fast.
 * Poll slow, i.e. every few minutes or hour or day, depending on how active that feed is.  This is nice to servers, but when the feed is updated, it'll take on average minutes, hours, or days to see it.  This is way too slow.
 
-[PubSubHubbub](PubSubHubbub), like many other protocols, is a "push" protocol.  The publisher pushes to the hub, and the hub multiplexes the push out to all the subscribers.  If the publisher and hub are performing well, the subscriber could get notified within seconds (and definitely under a minute), regardless of how often the feed is updated, and using only minimal resources for all parties involved.
+PubSubHubbub, like many other protocols, is a "push" protocol.  The publisher pushes to the hub, and the hub multiplexes the push out to all the subscribers.  If the publisher and hub are performing well, the subscriber could get notified within seconds (and definitely under a minute), regardless of how often the feed is updated, and using only minimal resources for all parties involved.
 
 So that's what this is all about.
 
