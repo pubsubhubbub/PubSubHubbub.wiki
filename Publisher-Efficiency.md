@@ -2,12 +2,12 @@ PubSubHubbub provides high-throughput event delivery for subscribers by aggregat
 
 But what about the Publisher side? One question I've heard from people is, *"How can this be efficient if the Hub has to re-pull the feed on every publish event?"* This document attempts to answer this question.
 
-## HTTP persistent connections and pipelining
+# HTTP persistent connections and pipelining
 By default in HTTP 1.1, TCP connections will be reused between requests. For a publisher serving many separate Atom feeds, this allows Hubs to get around the expense of creating a new TCP connection every time an event happens. Instead, Hubs MAY leave their TCP connections open and reuse them to make HTTP requests for freshly published events.
 
 [Pipelining](http://en.wikipedia.org/wiki/HTTP_pipelining) allows a single TCP connection to make a series of HTTP requests simultaneously in batch. This reduces the round-trip time of the HTTP requests and maximizes the data sent per packet, cutting down on the number of total packets sent and received. To this end, both Hubs and Publishers SHOULD support HTTP piplining.
 
-## Feed windowing
+# Feed windowing
 
 Publishers SHOULD properly supply the caching headers Last-Modified and ETag for their Atom feed responses. Hubs SHOULD respect these fields and supply them properly on requests (receiving a 304 response if no content has changed). The great thing about ETag headers is that they are opaque and must be reproduced by the requesting client exactly. That means Publishers can encode information in the ETag to represent the state of the requesting client.
 
@@ -31,11 +31,11 @@ header_value = '%s:%s' % (entry_id, signature)
 
 For additional HTTP correctness, publishers SHOULD ensure they serve a `Vary: If-None-Match` or `Vary: If-Modified-Since` header in their response to indicate the [cachability of the response](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.44).
 
-## Atom feed archiving
+# Atom feed archiving
 
 [RFC5005](http://www.ietf.org/rfc/rfc5005.txt) defines a convention for having archives of feeds organized in chunks of an arbitrary size based on time. Using this convention, publishers can reduce the size of their "latest items" feed, and thus save bandwidth and CPU serving the latest contents to Hubs.
 
-## Serving feeds from multiple datacenters
+# Serving feeds from multiple datacenters
 
 One thing many large publishers do is serve their feeds from multiple datacenters at the same time. Often this is done using master-slave replication, but this also applies to master-master replication. Essentially, each feed has a primary datacenter where all writes go. After the write, the data is replicated to all other datacenters in a lazy fashion (eventually consistent).
 
