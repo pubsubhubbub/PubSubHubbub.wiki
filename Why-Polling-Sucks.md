@@ -1,5 +1,3 @@
-#Why Polling Sucks
-
 The current way that people get updates to feeds today on the web is polling.
 
 That is, the subscriber sits in a loop and asks repeatedly,
