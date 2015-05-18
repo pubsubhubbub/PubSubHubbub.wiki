@@ -7,6 +7,6 @@ Hub implementations and hosted services:
 * Wolverine python/twisted -- https://github.com/progrium/wolverine by [Jeff Lindsay](http://progrium.com/)
 * WebGlue ruby -- http://github.com/zh/webglue/tree/master by [Stoyan Zhekov](http://zhekov.net/)
 * !Subfeedr perl -- http://github.com/miyagawa/Subfeedr by [Tatsuhiko Miyagawa](http://bulknews.typepad.com/)
-* PubSubHubbub-rb ruby -- http://github.com/barinek/pubsubhubbub-rb by Michael Barinek
-* SubHub Django integrated hub -- https://code.launchpad.net/subhub by Ivan Sagalaev
+* PubSubHubbub-rb ruby -- http://github.com/barinek/pubsubhubbub-rb by [Michael Barinek](http://www.barinek.com/)
+* SubHub Django integrated hub -- https://code.launchpad.net/subhub by [Ivan Sagalaev](http://softwaremaniacs.org/blog/)
 * Ayup hosted -- http://ayup.us/
