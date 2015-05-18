@@ -22,3 +22,5 @@ Please [email our list](http://groups.google.com/group/pubsubhubbub) to get your
 |  [twitterfeed](http://twitterfeed.com/) |  Subscribing | 
 |  [Tumblr](http://tumblr.com) |  [Publishing](http://blog.superfeedr.com/Tumblr/publisher/pubsubhubbub/tumblr-has-a-hub/) | 
 |  [WordPress](http://wordpress.com) |  [Publishing for wordpress.com blogs](http://en.blog.wordpress.com/2010/03/03/rub-a-dub-dub-in-the-pubsubhubbub/#) | 
+
+See also: [Julien's blog post from July 2013](http://blog.superfeedr.com/state-of-pubsubhubbub/).
