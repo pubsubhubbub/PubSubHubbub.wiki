@@ -1,7 +1,7 @@
-## Preconditions
+# Preconditions
 One important assumption these flows make is that hubs will send empty feed payloads to subscribers in the event that any of the feed's meta-data has changed. This is the portion of the feed outside the entry or item elements that includes any atom-link elements.
 
-### Moving Feeds
+## Moving Feeds
 Often when a company redesigns their site they also redo their URL scheme. This includes moving feed URLs to different locations. This has the potential to break feed subscribers. Currently the de facto standard is to have a host serve a 302 or 301 redirect on the old feed URL that directs to the new one. This is not just used for moves; FeedBurner's entire proxying model works by this mechanism.
 
 For polling clients this redirect scheme is fine. The poller will fetch the feed, get the redirect, then fetch the feed from the new location. From the standpoint of the end-user of a feed reader, the feed has never moved and there are no problems. Feed readers may cache the new feed location or update their configuration to never pull from the old location again (in the case of a 301 permanent redirect).
@@ -27,7 +27,7 @@ In the Hubbub world, this is potentially more difficult because a topic URL repr
 1. (optionally) After N days (say, 14), publisher stops serving events to both feeds
 1. (optionally) Subscriber re-fetches all feeds periodically to see if any atom:link addresses have changed
 
-### Changing Hubs
+## Changing Hubs
 Multiple hubs may be specified in the feed body of a single topic. This means the publisher may send publish events to multiple hubs at the same time. This is useful for enabling subscribers to prefer a particular hub for whatever reason (e.g., extra features, latency guarantees). There are situations where a publisher may decide they no longer want to publish their feed through a certain hub (e.g., that hub has poor performance). How do you stop using a hub while ensuring all existing subscribers move to the new one?
 
 For this example, assume we have two hubs, A and B. A is the old hub, B is the new hub.
