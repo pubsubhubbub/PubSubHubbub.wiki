@@ -1,5 +1,5 @@
 Want to get involved?  Please!  The more the merrier.
 
-Join [http://groups.google.com/group/pubsubhubbub the mailing list] first and let us know what you want to work on, so we don't duplicate any effort between people.
+Join [the mailing list](http://groups.google.com/group/pubsubhubbub) first and let us know what you want to work on, so we don't duplicate any effort between people.
 
 If you need a place to host your code or files, we can get you access to [the GitHub organization](https://github.com/pubsubhubbub/).
