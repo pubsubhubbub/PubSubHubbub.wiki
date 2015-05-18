@@ -1,4 +1,4 @@
-See [[SubscriberClients]] if you want to receive updates to feeds.
+See [[Subscriber Clients]] if you want to receive updates to feeds.
 
 # Clients for different languages
 
