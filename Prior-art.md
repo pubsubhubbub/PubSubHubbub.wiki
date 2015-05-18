@@ -1,4 +1,4 @@
-## RSS Cloud element
+# RSS Cloud element
 
 In the RSS 2.0 spec, Dave Winer defined a [Cloud element](http://cyber.law.harvard.edu/rss/soapMeetsRss.html#rsscloudInterface), which provides a way for feed publishers to ping the "cloud" when their feed is updated. Before working on the PubSubHubbub spec, we knew about RSS but had never heard of the cloud element; we figure this is because nobody actually uses it.
 
@@ -8,7 +8,7 @@ In contrast, the PubSubHubbub hub is a distinct component that pushes updates to
 
 So we definitely give Dave credit for coming up with this cloud idea, but we think PubSubHubbub takes this to the next level.
 
-## weblogs.com pings, changes.xml
+# weblogs.com pings, changes.xml
 
 Like the RSS Cloud element, the [weblogs.com ping interface](http://weblogs.com/api.html#1) and [changes.xml file](http://weblogs.com/api.html#10) handle the pub part of the problem, but miss the sub half that makes it useful.
 
