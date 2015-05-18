@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 We wanted to give some background on the design principles which shape the [[PubSubHubbub]] protocol.
 
 * **Keep pub & sub simple. Complexity at the hub.** There will be tons of publishers and tons of subscribers. We want to keep that process simple. Relatively few people will run hubs, and those who do will know what they're doing. As such, we push complexity to the middle (the hub) wherever possible.
