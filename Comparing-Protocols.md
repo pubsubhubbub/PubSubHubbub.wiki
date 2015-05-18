@@ -1,4 +1,4 @@
-# Comparison of !PubSubHubbub to light-pinging protocols
+# Comparison of PubSubHubbub to light-pinging protocols
 
 People want a comparison of the concrete differences between fat pinging (PubSubHubbub, [XMPP pubsub](http://xmpp.org/extensions/xep-0060.html)) and light pinging ([rssCloud](http://rsscloud.org/), [XML-RPC pings](http://www.xmlrpc.com/weblogsCom ), [changes.xml](http://www.weblogs.com/api.html#10), [SUP](http://code.google.com/p/simpleupdateprotocol/), [SLAP](http://joecascio.net/joecblog/2009/05/18/announcing-slap/)). This document aims to construct and convey an evaluation of these protocols that's easy to understand.
 
