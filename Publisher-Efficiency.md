@@ -39,7 +39,7 @@ For additional HTTP correctness, publishers SHOULD ensure they serve a `Vary: If
 
 One thing many large publishers do is serve their feeds from multiple datacenters at the same time. Often this is done using master-slave replication, but this also applies to master-master replication. Essentially, each feed has a primary datacenter where all writes go. After the write, the data is replicated to all other datacenters in a lazy fashion (eventually consistent).
 
-In the [world of RSS pings](https://code.google.com/p/pubsubhubbub/wiki/PriorArt), replication causes a significant issue:
+In the [world of RSS pings](Prior-art), replication causes a significant issue:
 
 1. Publisher adds content to a feed in the master datacenter
 1. Publisher sends a ping to Weblogs.com, etc
