@@ -7,7 +7,7 @@ See [[Subscriber Clients]] if you want to receive updates to feeds.
 * [PHP](https://github.com/pubsubhubbub/php-publisher) by [Josh Fraser](http://www.onlineaspect.com)
 * [Python](https://github.com/pubsubhubbub/php-publisher) [(PyPi)](http://pypi.python.org/pypi/PubSubHubbub_Publisher/1.0) by [Brett Slatkin](http://www.google.com/profiles/bslatkin)
 * [Ruby](http://github.com/igrigorik/PubSubHubbub/tree/master) via Event Machine by [Ilya Grigorik] (http://www.igvita.com/)
-* [Java](http://code.google.com/p/pubsubhubbub-java/) By [Royans](http://www.royans.net/)
+* [Java](https://github.com/royans/pubsubhubbub-java) By [Royans](http://www.royans.net/)
 * [Haskell](http://hackage.haskell.org/package/pubsub-0.10) (also does subscribing!) by Sigbjorn Finne
 * [C#] (http://code.google.com/p/pubsubhubbub-publisherclient-csharp/) by Daniel Selin
 
