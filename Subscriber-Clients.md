@@ -1,12 +1,12 @@
 See [[Publisher Clients]] if you publish a feed.
 
 #Clients for different languages
-
+https://github.com/royans/pubsubhubbub-java
 * [Haskell] (http://hackage.haskell.org/package/pubsub-0.10) by Sigbjorn Finne
 * [PHP] (http://github.com/lxbarth/PuSHSubscriber) by [Alex Barth](http://github.com/lxbarth)
 * [.NET] (http://code.google.com/p/npubsubhubbub/) by [Andrew Badera](http://higherefficiency.net/), http://github.com/kwwika/ASP.NET-MVC-PubSubHubbub-Subscriber
 * [Scala] (http://github.com/kafecho/scala-push) by [Guillaume Belrose](http://kafecho.blogspot.com/)
-* [Java] (http://code.google.com/p/pubsubhubbub-java/downloads/) by Oscar Novo
+* [Java] (https://github.com/royans/pubsubhubbub-java) by Oscar Novo
 * [Ruby On Rails] (http://github.com/empika/Superfeedr-PubSubHubbub-Rails-Plugin)
 
 # Frameworks/CMS systems
