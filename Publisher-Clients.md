@@ -13,6 +13,6 @@ See [[Subscriber Clients]] if you want to receive updates to feeds.
 
 # Plugins for different CMS systems
 
-* [WordPress](https://wordpress.org/plugins/pubsubhubbub/) by [Josh Fraser](http://www.onlineaspect.com Josh Fraser)
+* [WordPress](https://wordpress.org/plugins/pubsubhubbub/) by [Josh Fraser](http://www.onlineaspect.com) and [Matthias Pfefferle](http://notizblog.org)
 * [MovableType](http://github.com/miyagawa/MT-PubSubHubbub/tree/master) by [Tatsuhiko Miyagawa](http://bulknews.typepad.com/)
 * [Drupal](https://www.drupal.org/project/pusher) by Jo Bollen
