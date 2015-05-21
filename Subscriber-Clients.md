@@ -1,7 +1,7 @@
 See [[Publisher Clients]] if you publish a feed.
 
-#Clients for different languages
-https://github.com/royans/pubsubhubbub-java
+# Clients for different languages
+
 * [Haskell] (http://hackage.haskell.org/package/pubsub-0.10) by Sigbjorn Finne
 * [PHP] (http://github.com/lxbarth/PuSHSubscriber) by [Alex Barth](http://github.com/lxbarth)
 * [.NET] (http://code.google.com/p/npubsubhubbub/) by [Andrew Badera](http://higherefficiency.net/), http://github.com/kwwika/ASP.NET-MVC-PubSubHubbub-Subscriber
