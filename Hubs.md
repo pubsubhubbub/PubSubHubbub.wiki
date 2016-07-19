@@ -2,7 +2,7 @@ Hub implementations and hosted services:
 
 * [App Engine reference hub](http://pubsubhubbub.appspot.com) by [Brett Slatkin](http://www.onebigfluke.com/)
 * [Superfeedr hosted](http://blog.superfeedr.com/api/http/pubsubhubbub/pubsubhubbub/) by [Julien Genestoux](http://www.ouvre-boite.com/)
-* [WordPress plug-in](http://wordpress.org/plugins/pushpress/) by [Joseph Scott](http://josephscott.org/)
+* [WordPress plug-in](http://wordpress.org/plugins/pushpress/) by [Joseph Scott](http://josephscott.org/) and [Matthias Pfefferle](http://notizblog.org/)
 * [RabbitHub erlang](http://github.com/tonyg/rabbithub/#readme) by [Tony Garnock-Jones](http://www.lshift.net/) and [Alexis Richardson](http://www.rabbitmq.com/)
 * [Wolverine python/twisted](https://github.com/progrium/wolverine) by [Jeff Lindsay](http://progrium.com/)
 * [WebGlue ruby](http://github.com/zh/webglue/tree/master) by [Stoyan Zhekov](http://zhekov.net/)
