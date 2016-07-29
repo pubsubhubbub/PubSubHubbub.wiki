@@ -4,7 +4,6 @@ Please [email our list](http://groups.google.com/group/pubsubhubbub) to get your
 
 | *Who* |  *How* | 
 |-------|--------|
-|  [DotSpots](http://dotspots.com/) |  [Publishing](http://blog.dotspots.com/2010/01/21/dotspots-goes-real-time/) | 
 |  [Dreamwidth](http://www.dreamwidth.org) |  [Publishing](http://wiki.dwscoalition.org/notes/Dev_Setting_Up_PubSubHubbub) | 
 |  [Google](http://www.google.com/) |  See the [[PubSubHubbub at Google]] wiki page | 
 |  [InFeeds.com](http://www.infeeds.com/) |  Subscribing to all Google Reader shared items | 
