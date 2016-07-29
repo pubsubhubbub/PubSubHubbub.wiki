@@ -4,7 +4,6 @@ Please [email our list](http://groups.google.com/group/pubsubhubbub) to get your
 
 | *Who* |  *How* | 
 |-------|--------|
-|  [Cliqset](http://cliqset.com) |  [Publishing and Subscribing](http://blog.cliqset.com/2009/12/07/new-cliqset-features-rolling-out-today/) | 
 |  [DotSpots](http://dotspots.com/) |  [Publishing](http://blog.dotspots.com/2010/01/21/dotspots-goes-real-time/) | 
 |  [Dreamwidth](http://www.dreamwidth.org) |  [Publishing](http://wiki.dwscoalition.org/notes/Dev_Setting_Up_PubSubHubbub) | 
 |  [FriendFeed](http://www.friendfeed.com) |  [Subscribing](http://friendfeed.com/friendfeed-news/73d90026/today-google-engineers-announced-technology) | 
