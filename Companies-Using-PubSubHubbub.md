@@ -10,7 +10,6 @@ Please [email our list](http://groups.google.com/group/pubsubhubbub) to get your
 |  [LiveJournal](http://www.livejournal.com) |  [Publishing](http://community.livejournal.com/lj_releases/48563.html) | 
 |  [MySpace](http://myspace.com//) |  [Publishing](http://wiki.developer.myspace.com/index.php?title=Real_Time_Stream_Functional_Overview) ([more](http://developer.myspace.com/Community/blogs/devteam/archive/2009/12/08/opening-the-flood-gates-and-unleashing-the-data.aspx)) | 
 |  [Netvibes](http://netvibes.com) |  [Subscribing](http://www.readwriteweb.com/archives/netvibes_launches_ultimate_news_and_lifestyle_dash.php) | 
-|  [Posterous](http://posterous.com/) |  [Publishing](http://blog.superfeedr.com/PubSubHubbub/posterous/publisher/posterous-supports-pubsubhubbub-with-superfeedr/) | 
 |  [Six Apart](http://www.sixapart.com) |  [TypePad publishing](http://everything.typepad.com/blog/2009/09/real-time-web-pushing-your-blogs.html) | 
 |  [Superfeedr](http://superfeedr.com) |  [Running a hub](http://groups.google.com/group/superfeedr/web/pubsubhubbub) | 
 |  [twitterfeed](http://twitterfeed.com/) |  Subscribing | 
