@@ -7,7 +7,6 @@ Please [email our list](http://groups.google.com/group/pubsubhubbub) to get your
 |  [Dreamwidth](http://www.dreamwidth.org) |  [Publishing](http://wiki.dwscoalition.org/notes/Dev_Setting_Up_PubSubHubbub) | 
 |  [Google](http://www.google.com/) |  See the [[PubSubHubbub at Google]] wiki page | 
 |  [InFeeds.com](http://www.infeeds.com/) |  Subscribing to all Google Reader shared items | 
-|  [livedoor](http://www.livedoor.com) |  [Press release](http://corp.livedoor.com/pressrelease/2009/08/0818-01.html) | 
 |  [LiveJournal](http://www.livejournal.com) |  [Publishing](http://community.livejournal.com/lj_releases/48563.html) | 
 |  [MySpace](http://myspace.com//) |  [Publishing](http://wiki.developer.myspace.com/index.php?title=Real_Time_Stream_Functional_Overview) ([more](http://developer.myspace.com/Community/blogs/devteam/archive/2009/12/08/opening-the-flood-gates-and-unleashing-the-data.aspx)) | 
 |  [Netvibes](http://netvibes.com) |  [Subscribing](http://www.readwriteweb.com/archives/netvibes_launches_ultimate_news_and_lifestyle_dash.php) | 
