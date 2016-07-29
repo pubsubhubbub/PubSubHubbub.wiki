@@ -6,7 +6,6 @@ Please [email our list](http://groups.google.com/group/pubsubhubbub) to get your
 |-------|--------|
 |  [DotSpots](http://dotspots.com/) |  [Publishing](http://blog.dotspots.com/2010/01/21/dotspots-goes-real-time/) | 
 |  [Dreamwidth](http://www.dreamwidth.org) |  [Publishing](http://wiki.dwscoalition.org/notes/Dev_Setting_Up_PubSubHubbub) | 
-|  [FriendFeed](http://www.friendfeed.com) |  [Subscribing](http://friendfeed.com/friendfeed-news/73d90026/today-google-engineers-announced-technology) | 
 |  [Google](http://www.google.com/) |  See the [[PubSubHubbub at Google]] wiki page | 
 |  [InFeeds.com](http://www.infeeds.com/) |  Subscribing to all Google Reader shared items | 
 |  [livedoor](http://www.livedoor.com) |  [Press release](http://corp.livedoor.com/pressrelease/2009/08/0818-01.html) | 
